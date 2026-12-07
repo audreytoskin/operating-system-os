@@ -43,9 +43,9 @@ do
     sed -E 's|/usr/local|/usr|g' --in-place "$file"
 done
 # NOTE: systemd actions other than enabling/disabling units also not available in chroot.
-sed -E 's/^ *systemctl daemon-reload/# &/g' --in-place **/*.sh
-sed -E 's/^ *systemctl (stop|(re)?start)/# &/g' --in-place **/*.sh
-sed -E 's/(^ *systemctl [[:alnum:].,_-]+) --now/\1/g' --in-place **/*.sh
+sed -E 's/^ *(sudo )?systemctl daemon-reload/# &/g' --in-place **/*.sh
+sed -E 's/^ *(sudo )?systemctl (stop|(re)?start)/# &/g' --in-place **/*.sh
+sed -E 's/(^ *(sudo )?systemctl [[:alnum:].,_-]+) --now/\1/g' --in-place **/*.sh
 
 cd ./speaker-fix/
 bash -xe ./install.sh --force
