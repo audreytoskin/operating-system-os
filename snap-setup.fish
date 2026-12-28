@@ -5,15 +5,13 @@
 
 # Annoying workarounds to get Snap to work under SELinux...
 if test -L /home
-then
     mv /home /home.symlink
     mkdir /home
-fi
+end
 if ! grep -E '^ */var/home +/home +none +bind' /etc/fstab
-then
     mount -o bind /var/home /home
     echo '/var/home    /home    none    bind,defaults,nofail' >> /etc/fstab
-fi
+end
 
 systemctl restart snapd.socket snapd.service
 snap wait system seed.loaded
