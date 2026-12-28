@@ -86,7 +86,7 @@ dnf5 install -y gnome-software gnome-shell-extension-gpaste gpaste hunspell-deve
 dnf5 install -y emacs fossil git-filter-repo guile30 libgccjit libgccjit-devel lua luajit luarocks mercurial mosh nodejs-corepack pipx rpmconf rpmdeplint rpmlint rubygems setroubleshoot sshuttle tortoisehg yarnpkg
 
 # Creative tools...
-dnf5 install -y amsynth darktable drumkv1 gimp inkscape krita lv2-amsynth-plugin padthv1 samplv1 scribus synthv1 vst-amsynth-plugin
+dnf5 install -y amsynth darktable drumkv1 gimp inkscape krita lmms lv2-amsynth-plugin padthv1 samplv1 scribus synthv1 vst-amsynth-plugin
 # Other music/audio apps? Unlike graphics, these don't need integration with system color management integration,
 # and the Flatpaks don't seem very taxing on CPU/GPU, so far...
 # ardour lmms musescore
